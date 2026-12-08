@@ -21,6 +21,14 @@
 
 <!-- ZORUNLU paragraf (yönerge, Kurallar): hangi yapay zekâ aracını hangi iş için kullandığınızı açıkça yazın. Test tasarımı kararlarını savunmada siz açıklayacaksınız. -->
 
+**Tahir Taş (kara kutu sorumlusu):** Çalışmamda Anthropic'in Claude modelini (Claude masaüstü uygulamasındaki Claude Code aracı) kullandım. Claude'u üç iş için kullandım:
+
+- **Proje altyapısı:** GitHub deposunun klasör yapısını, rapor şablonlarını, `README.md` ve `CALISMA_KURALLARI.md` dosyalarını oluşturmak; görev dağılımı için öneri almak ve değişiklikleri GitHub'a göndermek.
+- **Konuları anlamak:** Denklik paylarını, 2 ve 3 değerli sınır değer analizini, karar tablolarını (sadeleştirme ve imkânsız kurallar dahil) ve bir durumun gerçekten belirsizlik sayılıp sayılmayacağını Claude'a sorarak öğrendim.
+- **Taslak yazmak:** 1.2 belirsizlikler tablosu, 1.3 test koşulları, 2.1 denklik payları, 2.2 sınır değerleri ve 2 ve 3 değerli BVA farkını gösteren örnek, 2.3 ve 2.4 karar tabloları, 2.5 test durumu tablosu ve 7.2 değerlendirme bölümünün ilk taslaklarını Claude yazdı. TK-02 test koşulunu ve `giris_dk` için DP-01–DP-04 paylarını önce kendim yazdım, Claude düzeltme önerdi.
+
+Belirsizliklerdeki kararları ben verdim: abonelik gece tarifesinden önceliklidir (B-02), giriş ve çıkışın eşit olması geçerlidir (B-03), ondalık sayılar, 1/0 abone değerleri ve `True`/`False` dakika değerleri geçersizdir (B-04–B-06). Claude, test durumlarındaki beklenen sonuçları `sistemler/otopark.py` kodundan değil, yalnızca gereksinimlerden ve bu varsayımlardan hesaplayan bir betikle kontrol etti. Taslakların hepsini okuyup gözden geçirdim, gereken yerlerde değiştirdim.
+
 ## İçindekiler
 
 1. Test esası ve test koşulları
