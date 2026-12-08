@@ -38,15 +38,39 @@ Toplam 23 pay: 10 geçerli, 13 geçersiz.
 
 ### Payları kapsayan test durumları
 
-<!-- Her payın hangi test durumuyla kapsandığını gösterin. -->
+Her payın hangi test durumlarıyla kapsandığı aşağıdadır. Geçersiz paylar, her test durumunda tek bir geçersiz değer olacak şekilde ayrı ayrı test edilmiştir; tek istisna TD-10 ve TD-11'dir (bkz. 2.2'deki not). Bu iki test durumunda kaçınılmaz olarak bulunan DP-18, TD-17 ile ayrıca tek başına test edilmiştir.
 
-| Pay kimliği | Kapsayan test durumu |
+| Pay kimliği | Kapsayan test durumları |
 |---|---|
-| | |
+| DP-01 | TD-01 |
+| DP-02 | TD-02–TD-05, TD-12–TD-15, TD-18–TD-37, TD-53 |
+| DP-03 | TD-06–TD-09, TD-52, TD-54 |
+| DP-04 | TD-10 |
+| DP-05 | TD-38–TD-39 |
+| DP-06 | TD-40 |
+| DP-07 | TD-41–TD-42 |
+| DP-08 | TD-11 |
+| DP-09 | TD-02–TD-09, TD-12–TD-15, TD-18–TD-37, TD-52–TD-54 |
+| DP-10 | TD-16 |
+| DP-11 | TD-43–TD-44 |
+| DP-12 | TD-45 |
+| DP-13 | TD-46–TD-47 |
+| DP-14 | TD-52–TD-53 |
+| DP-15 | TD-02–TD-09, TD-12–TD-15, TD-18–TD-37, TD-54 |
+| DP-16 | TD-48–TD-49 |
+| DP-17 | TD-50–TD-51 |
+| DP-18 | TD-17 |
+| DP-19 | TD-08–TD-09, TD-12–TD-13, TD-18–TD-21, TD-54 |
+| DP-20 | TD-22–TD-25 |
+| DP-21 | TD-04–TD-05, TD-26–TD-29 |
+| DP-22 | TD-30–TD-33 |
+| DP-23 | TD-02–TD-03, TD-14–TD-15, TD-34–TD-37 |
 
 ### Denklik payı kapsama oranı
 
-<!-- Kapsama oranı = test edilen pay sayısı / toplam pay sayısı × 100. Hesabı açıkça yazın. -->
+Denklik payı kapsama oranı = test edilen pay sayısı / toplam pay sayısı × 100 = 23 / 23 × 100 = **%100**.
+
+Toplam 23 payın (10 geçerli, 13 geçersiz) her biri en az bir test durumuyla kapsanmıştır.
 
 ## 2.2 Sınır değer analizi
 
@@ -248,9 +272,63 @@ Sadeleştirilmiş tablo 4 kural içerir; her kural en az bir test durumuyla kaps
 
 ## 2.5 Test durumları
 
-<!-- Her test durumu en az şu alanları içerir: kimlik, ilgili test koşulu, ön koşul, girdi, beklenen sonuç. Beklenen sonuç gereksinimden alınır. Kimlikler tests/test_otopark.py içindeki docstring'lerle aynı olmalıdır. -->
+Sistem durumsuz bir fonksiyon olduğundan hiçbir test durumunun ön koşulu yoktur ("—"). Beklenen sonuçlar gereksinimlerden (G1–G5) ve 1.2'deki varsayımlardan (B-01–B-06) alınmıştır. Teknik sütununda bir test durumunun kapsadığı denklik payı (DP), BVA türü (2-BVA, 3-BVA) ve karar tablosu kuralı (KT1-A…D, KT2-A…D) gösterilir; bir test durumu birden fazla tekniğe hizmet edebilir. Kimlikler `tests/test_otopark.py` içindeki docstring'lerle aynı olmalıdır.
 
-| Kimlik | Test koşulu | Ön koşul | Girdi | Beklenen sonuç | Teknik |
+| Kimlik | Test koşulu | Ön koşul | Girdi (giris_dk, cikis_dk, abone) | Beklenen sonuç | Teknik |
 |---|---|---|---|---|---|
-| ÖRNEK – silin: TD-xx | TK-xx | (varsa) | (giris_dk, cikis_dk, abone) | (gereksinime göre sonuç) | (DP / 2-BVA / 3-BVA / KT1 / KT2) |
-| | | | | | |
+| TD-01 | TK-02 | — | (-1, 600, False) | ValueError | DP-01; 2-BVA; 3-BVA |
+| TD-02 | TK-04, TK-18 | — | (0, 600, False) | 180 TL | DP-02; 2-BVA; 3-BVA |
+| TD-03 | TK-04, TK-18 | — | (1, 600, False) | 180 TL | 3-BVA |
+| TD-04 | TK-14, TK-16 | — | (1318, 1400, False) | 80 TL | 3-BVA |
+| TD-05 | TK-14, TK-16 | — | (1319, 1400, False) | 80 TL | 2-BVA; 3-BVA; KT1-D |
+| TD-06 | TK-13 | — | (1320, 1400, False) | 60 TL | DP-03; 2-BVA; 3-BVA; KT1-B |
+| TD-07 | TK-13 | — | (1321, 1400, False) | 60 TL | 3-BVA |
+| TD-08 | TK-12 | — | (1438, 1439, False) | 0 TL | 3-BVA; KT1-C |
+| TD-09 | TK-03, TK-12 | — | (1439, 1439, False) | 0 TL | 2-BVA; 3-BVA |
+| TD-10 | TK-02 | — | (1440, 1439, False) | ValueError | DP-04; 2-BVA; 3-BVA — çıkışın girişten önce kalması kaçınılmazdır, bkz. 2.2 |
+| TD-11 | TK-02 | — | (0, -1, False) | ValueError | DP-08; 2-BVA; 3-BVA — çıkışın girişten önce kalması kaçınılmazdır, bkz. 2.2 |
+| TD-12 | TK-03 | — | (0, 0, False) | 0 TL | 2-BVA; 3-BVA |
+| TD-13 | TK-12 | — | (0, 1, False) | 0 TL | 3-BVA |
+| TD-14 | TK-04, TK-18 | — | (600, 1438, False) | 180 TL | 3-BVA |
+| TD-15 | TK-04, TK-18 | — | (600, 1439, False) | 180 TL | DP-09; 2-BVA; 3-BVA |
+| TD-16 | TK-02 | — | (600, 1440, False) | ValueError | DP-10; 2-BVA; 3-BVA |
+| TD-17 | TK-01 | — | (600, 599, False) | ValueError | DP-18; 2-BVA; 3-BVA |
+| TD-18 | TK-03 | — | (600, 600, False) | 0 TL | DP-19; 2-BVA; 3-BVA |
+| TD-19 | TK-12 | — | (600, 601, False) | 0 TL | 3-BVA |
+| TD-20 | TK-12 | — | (600, 614, False) | 0 TL | 3-BVA |
+| TD-21 | TK-12 | — | (600, 615, False) | 0 TL | 2-BVA; 3-BVA; KT1-C |
+| TD-22 | TK-11, TK-15 | — | (600, 616, False) | 50 TL | DP-15; DP-20; 2-BVA; 3-BVA; KT1-D |
+| TD-23 | TK-15 | — | (600, 617, False) | 50 TL | 3-BVA |
+| TD-24 | TK-15 | — | (600, 659, False) | 50 TL | 3-BVA |
+| TD-25 | TK-15 | — | (600, 660, False) | 50 TL | 2-BVA; 3-BVA; KT2-A |
+| TD-26 | TK-16 | — | (600, 661, False) | 80 TL | DP-21; 2-BVA; 3-BVA; KT2-B |
+| TD-27 | TK-16 | — | (600, 662, False) | 80 TL | 3-BVA |
+| TD-28 | TK-16 | — | (600, 779, False) | 80 TL | 3-BVA |
+| TD-29 | TK-16 | — | (600, 780, False) | 80 TL | 2-BVA; 3-BVA |
+| TD-30 | TK-17 | — | (600, 781, False) | 120 TL | DP-22; 2-BVA; 3-BVA; KT2-C |
+| TD-31 | TK-17 | — | (600, 782, False) | 120 TL | 3-BVA |
+| TD-32 | TK-17 | — | (600, 959, False) | 120 TL | 3-BVA |
+| TD-33 | TK-17 | — | (600, 960, False) | 120 TL | 2-BVA; 3-BVA |
+| TD-34 | TK-18 | — | (600, 961, False) | 180 TL | DP-23; 2-BVA; 3-BVA; KT2-D |
+| TD-35 | TK-18 | — | (600, 962, False) | 180 TL | 3-BVA |
+| TD-36 | TK-18 | — | (0, 1438, False) | 180 TL | 3-BVA |
+| TD-37 | TK-18 | — | (0, 1439, False) | 180 TL | 2-BVA; 3-BVA |
+| TD-38 | TK-05 | — | (600.5, 660, False) | ValueError | DP-05 |
+| TD-39 | TK-05 | — | (600.0, 660, False) | ValueError | DP-05 — B-04: tam değerli ondalık |
+| TD-40 | TK-06 | — | (True, 660, False) | ValueError | DP-06 — B-06 |
+| TD-41 | TK-07 | — | ('600', 660, False) | ValueError | DP-07 |
+| TD-42 | TK-07 | — | (None, 660, False) | ValueError | DP-07 |
+| TD-43 | TK-05 | — | (600, 660.5, False) | ValueError | DP-11 |
+| TD-44 | TK-05 | — | (600, 660.0, False) | ValueError | DP-11 — B-04: tam değerli ondalık |
+| TD-45 | TK-06 | — | (0, True, False) | ValueError | DP-12 — B-06; giriş 0 seçildi, böylece True=1 olarak yorumlansa bile çıkış girişten önce kalmaz |
+| TD-46 | TK-07 | — | (600, '660', False) | ValueError | DP-13 |
+| TD-47 | TK-07 | — | (600, None, False) | ValueError | DP-13 |
+| TD-48 | TK-10 | — | (600, 660, 1) | ValueError | DP-16 — B-05 |
+| TD-49 | TK-10 | — | (600, 660, 0) | ValueError | DP-16 — B-05 |
+| TD-50 | TK-10 | — | (600, 660, 'evet') | ValueError | DP-17 |
+| TD-51 | TK-10 | — | (600, 660, None) | ValueError | DP-17 |
+| TD-52 | TK-09 | — | (1350, 1410, True) | 0 TL | DP-14; KT1-A (kural 1) — B-02 |
+| TD-53 | TK-08 | — | (600, 660, True) | 0 TL | DP-14; KT1-A (kural 3) |
+| TD-54 | TK-12 | — | (1350, 1360, False) | 0 TL | KT1-C (kural 6) — TK-12: gece girişi, süre 10 dk |
+
+Toplam 54 test durumu vardır; bunların 19 tanesinde beklenen sonuç ValueError'dır.
