@@ -1,0 +1,460 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Onur\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Onur\Desktop\grup-g-otopark
+collecting ... collected 58 items
+
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-02 / G1, G5-0-600-False-180] PASSED [  1%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-03 / G1, G5-1-600-False-180] PASSED [  3%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-04 / G4, G5-1318-1400-False-80] PASSED [  5%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-05 / G4, G5-1319-1400-False-80] PASSED [  6%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-06 / G4-1320-1400-False-60] FAILED [  8%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-07 / G4-1321-1400-False-60] PASSED [ 10%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-08 / G3-1438-1439-False-0] PASSED [ 12%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-09 / G1, G3-1439-1439-False-0] FAILED [ 13%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-12 / G1, G3-0-0-False-0] FAILED [ 15%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-13 / G3-0-1-False-0] PASSED [ 17%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-14 / G1, G5-600-1438-False-180] PASSED [ 18%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-15 / G1, G5-600-1439-False-180] PASSED [ 20%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-18 / G1, G3-600-600-False-0] FAILED [ 22%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-19 / G3-600-601-False-0] PASSED [ 24%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-20 / G3-600-614-False-0] PASSED [ 25%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-21 / G3-600-615-False-0] FAILED [ 27%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-22 / G2, G5-600-616-False-50] PASSED [ 29%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-23 / G5-600-617-False-50] PASSED [ 31%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-24 / G5-600-659-False-50] PASSED [ 32%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-25 / G5-600-660-False-50] PASSED [ 34%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-26 / G5-600-661-False-80] PASSED [ 36%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-27 / G5-600-662-False-80] PASSED [ 37%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-28 / G5-600-779-False-80] PASSED [ 39%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-29 / G5-600-780-False-80] FAILED [ 41%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-30 / G5-600-781-False-120] PASSED [ 43%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-31 / G5-600-782-False-120] PASSED [ 44%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-32 / G5-600-959-False-120] PASSED [ 46%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-33 / G5-600-960-False-120] PASSED [ 48%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-34 / G5-600-961-False-180] PASSED [ 50%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-35 / G5-600-962-False-180] PASSED [ 51%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-36 / G5-0-1438-False-180] PASSED [ 53%]
+tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-37 / G5-0-1439-False-180] PASSED [ 55%]
+tests/test_otopark.py::test_karar_tablosu_1_ek_kurallar[TD-52 / G2-1350-1410-True-0] FAILED [ 56%]
+tests/test_otopark.py::test_karar_tablosu_1_ek_kurallar[TD-53 / G2-600-660-True-0] PASSED [ 58%]
+tests/test_otopark.py::test_karar_tablosu_1_ek_kurallar[TD-54 / G3-1350-1360-False-0] PASSED [ 60%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-01 / G1--1-600-False] PASSED [ 62%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-10 / G1-1440-1439-False] PASSED [ 63%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-11 / G1-0--1-False] PASSED [ 65%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-16 / G1-600-1440-False] PASSED [ 67%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-17 / G1-600-599-False] PASSED [ 68%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-38 / G1-600.5-660-False] PASSED [ 70%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-39 / G1-600.0-660-False] PASSED [ 72%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-40 / G1-True-660-False] PASSED [ 74%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-41 / G1-600-660-False] PASSED [ 75%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-42 / G1-None-660-False] PASSED [ 77%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-43 / G1-600-660.5-False] PASSED [ 79%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-44 / G1-600-660.0-False] PASSED [ 81%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-45 / G1-0-True-False] PASSED [ 82%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-46 / G1-600-660-False] PASSED [ 84%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-47 / G1-600-None-False] PASSED [ 86%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-48 / G2-600-660-1] PASSED [ 87%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-49 / G2-600-660-0] PASSED [ 89%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-50 / G2-600-660-evet] PASSED [ 91%]
+tests/test_otopark.py::test_gecersiz_girdiler[TD-51 / G2-600-660-None] PASSED [ 93%]
+tests/test_otopark.py::test_beyaz_kutu_ek_gecersiz[TD-60 / G1-False-660-False] PASSED [ 94%]
+tests/test_otopark.py::test_beyaz_kutu_ek_gecersiz[TD-61 / G1-0-False-False] PASSED [ 96%]
+tests/test_otopark.py::test_beyaz_kutu_ek_gecerli[TD-62 / G2, G4-1320-1400-True-0] PASSED [ 98%]
+tests/test_otopark.py::test_beyaz_kutu_ek_gecerli[TD-63 / G2, G3-600-610-True-0] PASSED [100%]
+
+================================== FAILURES ===================================
+________ test_bva_ve_kademeler_gecerli[TD-06 / G4-1320-1400-False-60] _________
+
+td = 'TD-06 / G4', giris_dk = 1320, cikis_dk = 1400, abone = False
+beklenen = 60
+
+    @pytest.mark.parametrize(
+        "td, giris_dk, cikis_dk, abone, beklenen",
+        [
+            # giris_dk sınırları (0, 1319, 1320, 1439)
+            ("TD-02 / G1, G5", 0, 600, False, 180),
+            ("TD-03 / G1, G5", 1, 600, False, 180),
+            ("TD-04 / G4, G5", 1318, 1400, False, 80),
+            ("TD-05 / G4, G5", 1319, 1400, False, 80),
+            ("TD-06 / G4", 1320, 1400, False, 60),
+            ("TD-07 / G4", 1321, 1400, False, 60),
+            ("TD-08 / G3", 1438, 1439, False, 0),
+            ("TD-09 / G1, G3", 1439, 1439, False, 0),
+            # cikis_dk sınırları (0, 1439)
+            ("TD-12 / G1, G3", 0, 0, False, 0),
+            ("TD-13 / G3", 0, 1, False, 0),
+            ("TD-14 / G1, G5", 600, 1438, False, 180),
+            ("TD-15 / G1, G5", 600, 1439, False, 180),
+            # süre sınırları: 0, 15 | 16 (G3 ve 1. kademe)
+            ("TD-18 / G1, G3", 600, 600, False, 0),
+            ("TD-19 / G3", 600, 601, False, 0),
+            ("TD-20 / G3", 600, 614, False, 0),
+            ("TD-21 / G3", 600, 615, False, 0),
+            ("TD-22 / G2, G5", 600, 616, False, 50),
+            ("TD-23 / G5", 600, 617, False, 50),
+            # süre sınırları: 60 | 61 (1. ve 2. kademe)
+            ("TD-24 / G5", 600, 659, False, 50),
+            ("TD-25 / G5", 600, 660, False, 50),
+            ("TD-26 / G5", 600, 661, False, 80),
+            ("TD-27 / G5", 600, 662, False, 80),
+            # süre sınırları: 180 | 181 (2. ve 3. kademe)
+            ("TD-28 / G5", 600, 779, False, 80),
+            ("TD-29 / G5", 600, 780, False, 80),
+            ("TD-30 / G5", 600, 781, False, 120),
+            ("TD-31 / G5", 600, 782, False, 120),
+            # süre sınırları: 360 | 361 (3. kademe ve günlük tavan)
+            ("TD-32 / G5", 600, 959, False, 120),
+            ("TD-33 / G5", 600, 960, False, 120),
+            ("TD-34 / G5", 600, 961, False, 180),
+            ("TD-35 / G5", 600, 962, False, 180),
+            # süre üst ucu (1438, 1439)
+            ("TD-36 / G5", 0, 1438, False, 180),
+            ("TD-37 / G5", 0, 1439, False, 180),
+        ],
+    )
+    def test_bva_ve_kademeler_gecerli(td, giris_dk, cikis_dk, abone, beklenen):
+        """TD-02..TD-37 (geçerli) / G1, G2, G3, G4, G5: BVA, denklik payları ve karar tablosu testleri."""
+>       assert otopark_ucreti(giris_dk, cikis_dk, abone) == beklenen
+E       assert 80 == 60
+E        +  where 80 = otopark_ucreti(1320, 1400, False)
+
+tests\test_otopark.py:72: AssertionError
+_______ test_bva_ve_kademeler_gecerli[TD-09 / G1, G3-1439-1439-False-0] _______
+
+td = 'TD-09 / G1, G3', giris_dk = 1439, cikis_dk = 1439, abone = False
+beklenen = 0
+
+    @pytest.mark.parametrize(
+        "td, giris_dk, cikis_dk, abone, beklenen",
+        [
+            # giris_dk sınırları (0, 1319, 1320, 1439)
+            ("TD-02 / G1, G5", 0, 600, False, 180),
+            ("TD-03 / G1, G5", 1, 600, False, 180),
+            ("TD-04 / G4, G5", 1318, 1400, False, 80),
+            ("TD-05 / G4, G5", 1319, 1400, False, 80),
+            ("TD-06 / G4", 1320, 1400, False, 60),
+            ("TD-07 / G4", 1321, 1400, False, 60),
+            ("TD-08 / G3", 1438, 1439, False, 0),
+            ("TD-09 / G1, G3", 1439, 1439, False, 0),
+            # cikis_dk sınırları (0, 1439)
+            ("TD-12 / G1, G3", 0, 0, False, 0),
+            ("TD-13 / G3", 0, 1, False, 0),
+            ("TD-14 / G1, G5", 600, 1438, False, 180),
+            ("TD-15 / G1, G5", 600, 1439, False, 180),
+            # süre sınırları: 0, 15 | 16 (G3 ve 1. kademe)
+            ("TD-18 / G1, G3", 600, 600, False, 0),
+            ("TD-19 / G3", 600, 601, False, 0),
+            ("TD-20 / G3", 600, 614, False, 0),
+            ("TD-21 / G3", 600, 615, False, 0),
+            ("TD-22 / G2, G5", 600, 616, False, 50),
+            ("TD-23 / G5", 600, 617, False, 50),
+            # süre sınırları: 60 | 61 (1. ve 2. kademe)
+            ("TD-24 / G5", 600, 659, False, 50),
+            ("TD-25 / G5", 600, 660, False, 50),
+            ("TD-26 / G5", 600, 661, False, 80),
+            ("TD-27 / G5", 600, 662, False, 80),
+            # süre sınırları: 180 | 181 (2. ve 3. kademe)
+            ("TD-28 / G5", 600, 779, False, 80),
+            ("TD-29 / G5", 600, 780, False, 80),
+            ("TD-30 / G5", 600, 781, False, 120),
+            ("TD-31 / G5", 600, 782, False, 120),
+            # süre sınırları: 360 | 361 (3. kademe ve günlük tavan)
+            ("TD-32 / G5", 600, 959, False, 120),
+            ("TD-33 / G5", 600, 960, False, 120),
+            ("TD-34 / G5", 600, 961, False, 180),
+            ("TD-35 / G5", 600, 962, False, 180),
+            # süre üst ucu (1438, 1439)
+            ("TD-36 / G5", 0, 1438, False, 180),
+            ("TD-37 / G5", 0, 1439, False, 180),
+        ],
+    )
+    def test_bva_ve_kademeler_gecerli(td, giris_dk, cikis_dk, abone, beklenen):
+        """TD-02..TD-37 (geçerli) / G1, G2, G3, G4, G5: BVA, denklik payları ve karar tablosu testleri."""
+>       assert otopark_ucreti(giris_dk, cikis_dk, abone) == beklenen
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_otopark.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+giris_dk = 1439, cikis_dk = 1439, abone = False
+
+    def otopark_ucreti(giris_dk, cikis_dk, abone):
+        _dakika_dogrula(giris_dk, "Giriş")
+        _dakika_dogrula(cikis_dk, "Çıkış")
+        if cikis_dk <= giris_dk:
+>           raise ValueError("Çıkış girişten önce olamaz")
+E           ValueError: Çıkış girişten önce olamaz
+
+sistemler\otopark.py:19: ValueError
+__________ test_bva_ve_kademeler_gecerli[TD-12 / G1, G3-0-0-False-0] __________
+
+td = 'TD-12 / G1, G3', giris_dk = 0, cikis_dk = 0, abone = False, beklenen = 0
+
+    @pytest.mark.parametrize(
+        "td, giris_dk, cikis_dk, abone, beklenen",
+        [
+            # giris_dk sınırları (0, 1319, 1320, 1439)
+            ("TD-02 / G1, G5", 0, 600, False, 180),
+            ("TD-03 / G1, G5", 1, 600, False, 180),
+            ("TD-04 / G4, G5", 1318, 1400, False, 80),
+            ("TD-05 / G4, G5", 1319, 1400, False, 80),
+            ("TD-06 / G4", 1320, 1400, False, 60),
+            ("TD-07 / G4", 1321, 1400, False, 60),
+            ("TD-08 / G3", 1438, 1439, False, 0),
+            ("TD-09 / G1, G3", 1439, 1439, False, 0),
+            # cikis_dk sınırları (0, 1439)
+            ("TD-12 / G1, G3", 0, 0, False, 0),
+            ("TD-13 / G3", 0, 1, False, 0),
+            ("TD-14 / G1, G5", 600, 1438, False, 180),
+            ("TD-15 / G1, G5", 600, 1439, False, 180),
+            # süre sınırları: 0, 15 | 16 (G3 ve 1. kademe)
+            ("TD-18 / G1, G3", 600, 600, False, 0),
+            ("TD-19 / G3", 600, 601, False, 0),
+            ("TD-20 / G3", 600, 614, False, 0),
+            ("TD-21 / G3", 600, 615, False, 0),
+            ("TD-22 / G2, G5", 600, 616, False, 50),
+            ("TD-23 / G5", 600, 617, False, 50),
+            # süre sınırları: 60 | 61 (1. ve 2. kademe)
+            ("TD-24 / G5", 600, 659, False, 50),
+            ("TD-25 / G5", 600, 660, False, 50),
+            ("TD-26 / G5", 600, 661, False, 80),
+            ("TD-27 / G5", 600, 662, False, 80),
+            # süre sınırları: 180 | 181 (2. ve 3. kademe)
+            ("TD-28 / G5", 600, 779, False, 80),
+            ("TD-29 / G5", 600, 780, False, 80),
+            ("TD-30 / G5", 600, 781, False, 120),
+            ("TD-31 / G5", 600, 782, False, 120),
+            # süre sınırları: 360 | 361 (3. kademe ve günlük tavan)
+            ("TD-32 / G5", 600, 959, False, 120),
+            ("TD-33 / G5", 600, 960, False, 120),
+            ("TD-34 / G5", 600, 961, False, 180),
+            ("TD-35 / G5", 600, 962, False, 180),
+            # süre üst ucu (1438, 1439)
+            ("TD-36 / G5", 0, 1438, False, 180),
+            ("TD-37 / G5", 0, 1439, False, 180),
+        ],
+    )
+    def test_bva_ve_kademeler_gecerli(td, giris_dk, cikis_dk, abone, beklenen):
+        """TD-02..TD-37 (geçerli) / G1, G2, G3, G4, G5: BVA, denklik payları ve karar tablosu testleri."""
+>       assert otopark_ucreti(giris_dk, cikis_dk, abone) == beklenen
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_otopark.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+giris_dk = 0, cikis_dk = 0, abone = False
+
+    def otopark_ucreti(giris_dk, cikis_dk, abone):
+        _dakika_dogrula(giris_dk, "Giriş")
+        _dakika_dogrula(cikis_dk, "Çıkış")
+        if cikis_dk <= giris_dk:
+>           raise ValueError("Çıkış girişten önce olamaz")
+E           ValueError: Çıkış girişten önce olamaz
+
+sistemler\otopark.py:19: ValueError
+________ test_bva_ve_kademeler_gecerli[TD-18 / G1, G3-600-600-False-0] ________
+
+td = 'TD-18 / G1, G3', giris_dk = 600, cikis_dk = 600, abone = False
+beklenen = 0
+
+    @pytest.mark.parametrize(
+        "td, giris_dk, cikis_dk, abone, beklenen",
+        [
+            # giris_dk sınırları (0, 1319, 1320, 1439)
+            ("TD-02 / G1, G5", 0, 600, False, 180),
+            ("TD-03 / G1, G5", 1, 600, False, 180),
+            ("TD-04 / G4, G5", 1318, 1400, False, 80),
+            ("TD-05 / G4, G5", 1319, 1400, False, 80),
+            ("TD-06 / G4", 1320, 1400, False, 60),
+            ("TD-07 / G4", 1321, 1400, False, 60),
+            ("TD-08 / G3", 1438, 1439, False, 0),
+            ("TD-09 / G1, G3", 1439, 1439, False, 0),
+            # cikis_dk sınırları (0, 1439)
+            ("TD-12 / G1, G3", 0, 0, False, 0),
+            ("TD-13 / G3", 0, 1, False, 0),
+            ("TD-14 / G1, G5", 600, 1438, False, 180),
+            ("TD-15 / G1, G5", 600, 1439, False, 180),
+            # süre sınırları: 0, 15 | 16 (G3 ve 1. kademe)
+            ("TD-18 / G1, G3", 600, 600, False, 0),
+            ("TD-19 / G3", 600, 601, False, 0),
+            ("TD-20 / G3", 600, 614, False, 0),
+            ("TD-21 / G3", 600, 615, False, 0),
+            ("TD-22 / G2, G5", 600, 616, False, 50),
+            ("TD-23 / G5", 600, 617, False, 50),
+            # süre sınırları: 60 | 61 (1. ve 2. kademe)
+            ("TD-24 / G5", 600, 659, False, 50),
+            ("TD-25 / G5", 600, 660, False, 50),
+            ("TD-26 / G5", 600, 661, False, 80),
+            ("TD-27 / G5", 600, 662, False, 80),
+            # süre sınırları: 180 | 181 (2. ve 3. kademe)
+            ("TD-28 / G5", 600, 779, False, 80),
+            ("TD-29 / G5", 600, 780, False, 80),
+            ("TD-30 / G5", 600, 781, False, 120),
+            ("TD-31 / G5", 600, 782, False, 120),
+            # süre sınırları: 360 | 361 (3. kademe ve günlük tavan)
+            ("TD-32 / G5", 600, 959, False, 120),
+            ("TD-33 / G5", 600, 960, False, 120),
+            ("TD-34 / G5", 600, 961, False, 180),
+            ("TD-35 / G5", 600, 962, False, 180),
+            # süre üst ucu (1438, 1439)
+            ("TD-36 / G5", 0, 1438, False, 180),
+            ("TD-37 / G5", 0, 1439, False, 180),
+        ],
+    )
+    def test_bva_ve_kademeler_gecerli(td, giris_dk, cikis_dk, abone, beklenen):
+        """TD-02..TD-37 (geçerli) / G1, G2, G3, G4, G5: BVA, denklik payları ve karar tablosu testleri."""
+>       assert otopark_ucreti(giris_dk, cikis_dk, abone) == beklenen
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_otopark.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+giris_dk = 600, cikis_dk = 600, abone = False
+
+    def otopark_ucreti(giris_dk, cikis_dk, abone):
+        _dakika_dogrula(giris_dk, "Giriş")
+        _dakika_dogrula(cikis_dk, "Çıkış")
+        if cikis_dk <= giris_dk:
+>           raise ValueError("Çıkış girişten önce olamaz")
+E           ValueError: Çıkış girişten önce olamaz
+
+sistemler\otopark.py:19: ValueError
+__________ test_bva_ve_kademeler_gecerli[TD-21 / G3-600-615-False-0] __________
+
+td = 'TD-21 / G3', giris_dk = 600, cikis_dk = 615, abone = False, beklenen = 0
+
+    @pytest.mark.parametrize(
+        "td, giris_dk, cikis_dk, abone, beklenen",
+        [
+            # giris_dk sınırları (0, 1319, 1320, 1439)
+            ("TD-02 / G1, G5", 0, 600, False, 180),
+            ("TD-03 / G1, G5", 1, 600, False, 180),
+            ("TD-04 / G4, G5", 1318, 1400, False, 80),
+            ("TD-05 / G4, G5", 1319, 1400, False, 80),
+            ("TD-06 / G4", 1320, 1400, False, 60),
+            ("TD-07 / G4", 1321, 1400, False, 60),
+            ("TD-08 / G3", 1438, 1439, False, 0),
+            ("TD-09 / G1, G3", 1439, 1439, False, 0),
+            # cikis_dk sınırları (0, 1439)
+            ("TD-12 / G1, G3", 0, 0, False, 0),
+            ("TD-13 / G3", 0, 1, False, 0),
+            ("TD-14 / G1, G5", 600, 1438, False, 180),
+            ("TD-15 / G1, G5", 600, 1439, False, 180),
+            # süre sınırları: 0, 15 | 16 (G3 ve 1. kademe)
+            ("TD-18 / G1, G3", 600, 600, False, 0),
+            ("TD-19 / G3", 600, 601, False, 0),
+            ("TD-20 / G3", 600, 614, False, 0),
+            ("TD-21 / G3", 600, 615, False, 0),
+            ("TD-22 / G2, G5", 600, 616, False, 50),
+            ("TD-23 / G5", 600, 617, False, 50),
+            # süre sınırları: 60 | 61 (1. ve 2. kademe)
+            ("TD-24 / G5", 600, 659, False, 50),
+            ("TD-25 / G5", 600, 660, False, 50),
+            ("TD-26 / G5", 600, 661, False, 80),
+            ("TD-27 / G5", 600, 662, False, 80),
+            # süre sınırları: 180 | 181 (2. ve 3. kademe)
+            ("TD-28 / G5", 600, 779, False, 80),
+            ("TD-29 / G5", 600, 780, False, 80),
+            ("TD-30 / G5", 600, 781, False, 120),
+            ("TD-31 / G5", 600, 782, False, 120),
+            # süre sınırları: 360 | 361 (3. kademe ve günlük tavan)
+            ("TD-32 / G5", 600, 959, False, 120),
+            ("TD-33 / G5", 600, 960, False, 120),
+            ("TD-34 / G5", 600, 961, False, 180),
+            ("TD-35 / G5", 600, 962, False, 180),
+            # süre üst ucu (1438, 1439)
+            ("TD-36 / G5", 0, 1438, False, 180),
+            ("TD-37 / G5", 0, 1439, False, 180),
+        ],
+    )
+    def test_bva_ve_kademeler_gecerli(td, giris_dk, cikis_dk, abone, beklenen):
+        """TD-02..TD-37 (geçerli) / G1, G2, G3, G4, G5: BVA, denklik payları ve karar tablosu testleri."""
+>       assert otopark_ucreti(giris_dk, cikis_dk, abone) == beklenen
+E       assert 50 == 0
+E        +  where 50 = otopark_ucreti(600, 615, False)
+
+tests\test_otopark.py:72: AssertionError
+_________ test_bva_ve_kademeler_gecerli[TD-29 / G5-600-780-False-80] __________
+
+td = 'TD-29 / G5', giris_dk = 600, cikis_dk = 780, abone = False, beklenen = 80
+
+    @pytest.mark.parametrize(
+        "td, giris_dk, cikis_dk, abone, beklenen",
+        [
+            # giris_dk sınırları (0, 1319, 1320, 1439)
+            ("TD-02 / G1, G5", 0, 600, False, 180),
+            ("TD-03 / G1, G5", 1, 600, False, 180),
+            ("TD-04 / G4, G5", 1318, 1400, False, 80),
+            ("TD-05 / G4, G5", 1319, 1400, False, 80),
+            ("TD-06 / G4", 1320, 1400, False, 60),
+            ("TD-07 / G4", 1321, 1400, False, 60),
+            ("TD-08 / G3", 1438, 1439, False, 0),
+            ("TD-09 / G1, G3", 1439, 1439, False, 0),
+            # cikis_dk sınırları (0, 1439)
+            ("TD-12 / G1, G3", 0, 0, False, 0),
+            ("TD-13 / G3", 0, 1, False, 0),
+            ("TD-14 / G1, G5", 600, 1438, False, 180),
+            ("TD-15 / G1, G5", 600, 1439, False, 180),
+            # süre sınırları: 0, 15 | 16 (G3 ve 1. kademe)
+            ("TD-18 / G1, G3", 600, 600, False, 0),
+            ("TD-19 / G3", 600, 601, False, 0),
+            ("TD-20 / G3", 600, 614, False, 0),
+            ("TD-21 / G3", 600, 615, False, 0),
+            ("TD-22 / G2, G5", 600, 616, False, 50),
+            ("TD-23 / G5", 600, 617, False, 50),
+            # süre sınırları: 60 | 61 (1. ve 2. kademe)
+            ("TD-24 / G5", 600, 659, False, 50),
+            ("TD-25 / G5", 600, 660, False, 50),
+            ("TD-26 / G5", 600, 661, False, 80),
+            ("TD-27 / G5", 600, 662, False, 80),
+            # süre sınırları: 180 | 181 (2. ve 3. kademe)
+            ("TD-28 / G5", 600, 779, False, 80),
+            ("TD-29 / G5", 600, 780, False, 80),
+            ("TD-30 / G5", 600, 781, False, 120),
+            ("TD-31 / G5", 600, 782, False, 120),
+            # süre sınırları: 360 | 361 (3. kademe ve günlük tavan)
+            ("TD-32 / G5", 600, 959, False, 120),
+            ("TD-33 / G5", 600, 960, False, 120),
+            ("TD-34 / G5", 600, 961, False, 180),
+            ("TD-35 / G5", 600, 962, False, 180),
+            # süre üst ucu (1438, 1439)
+            ("TD-36 / G5", 0, 1438, False, 180),
+            ("TD-37 / G5", 0, 1439, False, 180),
+        ],
+    )
+    def test_bva_ve_kademeler_gecerli(td, giris_dk, cikis_dk, abone, beklenen):
+        """TD-02..TD-37 (geçerli) / G1, G2, G3, G4, G5: BVA, denklik payları ve karar tablosu testleri."""
+>       assert otopark_ucreti(giris_dk, cikis_dk, abone) == beklenen
+E       assert 120 == 80
+E        +  where 120 = otopark_ucreti(600, 780, False)
+
+tests\test_otopark.py:72: AssertionError
+________ test_karar_tablosu_1_ek_kurallar[TD-52 / G2-1350-1410-True-0] ________
+
+td = 'TD-52 / G2', giris_dk = 1350, cikis_dk = 1410, abone = True, beklenen = 0
+
+    @pytest.mark.parametrize(
+        "td, giris_dk, cikis_dk, abone, beklenen",
+        [
+            ("TD-52 / G2", 1350, 1410, True, 0),   # KT1-A (kural 1), DP-14, B-02: abone gece 15 dk üstü
+            ("TD-53 / G2", 600, 660, True, 0),     # KT1-A (kural 3), DP-14: abone gündüz
+            ("TD-54 / G3", 1350, 1360, False, 0),  # KT1-C (kural 6): gece girişi, süre 10 dk
+        ],
+    )
+    def test_karar_tablosu_1_ek_kurallar(td, giris_dk, cikis_dk, abone, beklenen):
+        """TD-52..TD-54 / G2, G3: Karar Tablosu 1 abone ve gece kısa süre kuralları."""
+>       assert otopark_ucreti(giris_dk, cikis_dk, abone) == beklenen
+E       assert 60 == 0
+E        +  where 60 = otopark_ucreti(1350, 1410, True)
+
+tests\test_otopark.py:90: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-06 / G4-1320-1400-False-60]
+FAILED tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-09 / G1, G3-1439-1439-False-0]
+FAILED tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-12 / G1, G3-0-0-False-0]
+FAILED tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-18 / G1, G3-600-600-False-0]
+FAILED tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-21 / G3-600-615-False-0]
+FAILED tests/test_otopark.py::test_bva_ve_kademeler_gecerli[TD-29 / G5-600-780-False-80]
+FAILED tests/test_otopark.py::test_karar_tablosu_1_ek_kurallar[TD-52 / G2-1350-1410-True-0]
+======================== 7 failed, 51 passed in 0.16s =========================
