@@ -6,7 +6,7 @@
 
 ## 3.2 Kapsama ölçümü
 
-<!-- Kullanılan komutlar: coverage run --branch --include=sistemler/otopark.py -m pytest, coverage report -m, coverage html. HTML çıktısı kapsama/ klasöründedir. -->
+<!-- Kullanılan komutlar: coverage run -m pytest, coverage report, coverage html (ayarlar .coveragerc dosyasında: --branch açık, yalnızca sistemler/otopark.py ölçülür). HTML çıktısı kapsama/ klasöründedir. -->
 
 ### Kapsama sonuçları
 

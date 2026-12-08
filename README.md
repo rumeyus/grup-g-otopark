@@ -7,12 +7,13 @@ YZG3001 Yazılım Testi dönem ödevi (Mini Test Projesi) için grubumuzun çal�
 ```
 sistemler/otopark.py   Test edilen kod (DOKUNULMAZ)
 conftest.py            sistemler/ klasörünü import yoluna ekler (verilen dosya)
-tests/                 pytest testleri (test_otopark.py bizim testlerimiz)
+.coveragerc            Kapsama ayarları (HTML raporu kapsama/ içine yazılır)
+tests/                 pytest testleri                         -> teslim
 rapor/                 Raporun 7 bileşeni, her biri ayrı .md dosyası
-rapor/gorseller/       Rapordaki görseller (md içinden "gorseller/..." diye atıf)
-kapsama/               Teslim için coverage HTML çıktısı
-kanitlar/              Yürütme ve hata kanıtları (ekran görüntüsü, terminal çıktısı)
-birlestir.py / .bat    rapor/0*.md dosyalarını rapor/rapor.md içinde birleştirir
+rapor/gorseller/       Rapordaki görseller
+kapsama/               Kapsama raporunun HTML çıktısı            -> teslim
+kanitlar/              Yürütme ve hata kanıtları                 -> teslim
+rapor.pdf              rapor/ dosyalarından üretilen rapor       -> teslim
 ```
 
 ## Kurulum
@@ -22,6 +23,8 @@ Python 3.10 veya üstü gerekir.
 ```
 pip install pytest coverage
 ```
+
+Windows'ta `pytest` veya `coverage` komutu "bulunamadı" hatası verirse komutların başına `python -m` ekleyin: `python -m pytest -v`, `python -m coverage run -m pytest` gibi.
 
 ## Testleri çalıştırma
 
@@ -34,45 +37,28 @@ pytest -v
 ## Kapsama ölçümü
 
 ```
-coverage run --branch --include=sistemler/otopark.py -m pytest
-coverage report -m
+coverage run -m pytest
+coverage report
 coverage html
 ```
 
-`coverage html` çıktısı `htmlcov/` klasörüne gelir (git'e girmez). Teslimden önce `htmlcov/` içeriği `kapsama/` klasörüne kopyalanır.
+Ayarlar `.coveragerc` dosyasındadır: yalnızca `sistemler/otopark.py` ölçülür, dal kapsaması açıktır (`--branch`), `coverage report` kapsanmayan satırları (`Missing`) gösterir ve `coverage html` raporu doğrudan `kapsama/` klasörüne yazar. Ayrıca kopyalamaya gerek yoktur.
 
-## PDF üretme
+## Teslim
 
-Önce rapor dosyaları birleştirilir:
+Yönergeye göre teslim tek bir `.zip` dosyasıdır ve şunları içerir:
 
-```
-python birlestir.py
-```
+- `rapor.pdf`: `rapor/` klasöründeki 7 bileşen, bileşen numaralarıyla başlıklandırılmış (`00_kapak.md` … `07_hata_raporlari.md` sırasıyla)
+- `tests/`: çalıştırılabilir pytest testleri
+- `kapsama/`: kapsama raporunun HTML çıktısı veya ekran görüntüsü
+- `kanitlar/`: yürütme ve hata kanıtı olan ekran görüntüleri veya terminal çıktıları
 
-Windows'ta `birlestir.bat` dosyasına çift tıklamak da yeterlidir. Çıktı `rapor/rapor.md` dosyasıdır (git'e girmez).
+### Teslimden önce kontrol listesi
 
-### Yol 1: VS Code "Markdown PDF" eklentisi (yzane)
-
-1. Eklentiyi kurun: VS Code → Extensions → "Markdown PDF" (yayıncı: yzane).
-2. `python birlestir.py` ile `rapor/rapor.md` dosyasını üretin.
-3. `rapor/rapor.md` dosyasını açın, sağ tık → "Markdown PDF: Export (pdf)".
-4. Oluşan `rapor/rapor.pdf` dosyasını repo ana klasörüne `rapor.pdf` olarak taşıyın.
-
-### Yol 2: Pandoc ve xelatex (Türkçe karakter desteği için)
-
-Pandoc ve bir LaTeX dağıtımı (MiKTeX veya TeX Live) kurulu olmalıdır.
-
-```
-pandoc rapor/0*.md -o rapor.pdf --pdf-engine=xelatex --toc --resource-path=rapor -V mainfont="Calibri" -V geometry:margin=2.5cm
-```
-
-`--resource-path=rapor`, görsellerin `rapor/gorseller/` altında bulunabilmesi için eklenmiştir. PowerShell `rapor/0*.md` kalıbını kendisi genişletmezse önce `python birlestir.py` çalıştırıp `pandoc rapor/rapor.md ...` biçiminde kullanın.
-
-## Teslim paketi
-
-Tek bir `.zip` dosyası:
-
-- `rapor.pdf`
-- `tests/`
-- `kapsama/`
-- `kanitlar/`
+- [ ] `rapor/` dosyalarındaki bütün tablolar dolduruldu, `ÖRNEK – silin` satırları silindi
+- [ ] Kapaktaki roller ve "Yapay zekâ araçlarının kullanımı" paragrafı yazıldı
+- [ ] `pytest -v` çalıştırıldı, çıktısı `kanitlar/` klasörüne kaydedildi
+- [ ] `coverage run -m pytest` ve `coverage html` son haliyle çalıştırıldı (`kapsama/` güncel)
+- [ ] Her hata raporunun kanıtı `kanitlar/` klasöründe
+- [ ] `rapor.pdf` ana klasörde
+- [ ] `rapor.pdf`, `tests/`, `kapsama/`, `kanitlar/` tek bir `.zip` dosyasında

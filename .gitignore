@@ -9,11 +9,5 @@ htmlcov/
 .venv/
 venv/
 
-# Rapor çıktıları: rapor.pdf yalnızca teslimden önce üretilir, her değişiklikte
-# commit edilmez (CALISMA_KURALLARI.md). rapor.md, birlestir.py'nin ürettiği
-# geçici birleşik dosyadır; kaynak rapor/0*.md dosyalarıdır.
-rapor.pdf
-rapor/rapor.md
-
 # Kişisel editör ayarları: herkesin VS Code ayarı farklıdır, repoya girmez.
 .vscode/

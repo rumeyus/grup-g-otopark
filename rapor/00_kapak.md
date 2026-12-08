@@ -23,8 +23,6 @@
 
 ## İçindekiler
 
-<!-- PDF üretilirken otomatik oluşturulur (pandoc --toc) ya da elle doldurulur. -->
-
 1. Test esası ve test koşulları
 2. Kara kutu test tasarımı
 3. Beyaz kutu testleri ve kapsama

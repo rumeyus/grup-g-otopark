@@ -1,0 +1,11 @@
+# Kapsama ayarları: yalnızca otopark.py ölçülür, dal kapsaması açıktır ve
+# HTML raporu doğrudan teslim klasörü olan kapsama/ içine yazılır.
+[run]
+branch = True
+include = sistemler/otopark.py
+
+[report]
+show_missing = True
+
+[html]
+directory = kapsama

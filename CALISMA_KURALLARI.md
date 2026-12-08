@@ -24,9 +24,10 @@
 - Beklenen sonuçlar her zaman gereksinimden alınır, koddan değil.
 - Bir test başarısız olduğunda hata raporu yazmadan önce gereksinim tekrar okunur.
 
-## Rapor PDF'i
+## Rapor
 
-- `rapor.pdf` her değişiklikte commit edilmez, yalnızca teslimden önce üretilir.
+- Rapor `rapor/` klasöründeki `.md` dosyalarında yazılır.
+- `rapor.pdf` her değişiklikte commit edilmez, yalnızca teslimden önce üretilip ana klasöre konur.
 - 3. haftada bir deneme PDF'i alınır ve geniş tabloların sayfaya sığıp sığmadığı kontrol edilir.
 
 ## Gizlilik
