@@ -13,9 +13,9 @@
 
 | Üye | Rol | Birincil sorumluluk |
 |---|---|---|
-| Onur Uzun | | |
-| Tahir Taş | | |
-| Murat Can Akyol | | |
+| Onur Uzun | Beyaz kutu ve otomasyon sorumlusu | pytest ile otomatik testler, ifade ve dal kapsaması ölçümü |
+| Tahir Taş | Kara kutu sorumlusu | Denklik payları, sınır değer analizi, karar tablosu ve kapsama hesapları |
+| Murat Can Akyol | Test yöneticisi | Risk analizi, keşif testi oturumu, hata raporları, değerlendirme raporunun derlenmesi |
 
 ## Yapay zekâ araçlarının kullanımı
 
