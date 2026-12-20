@@ -5,7 +5,6 @@
 | Ders | YZG3001 Yazılım Testi |
 | Grup | G |
 | Sistem | Sistem 7: Otopark ücreti (`sistemler/otopark.py`) |
-| Teslim tarihi | <!-- gg.aa.yyyy --> |
 
 ## Grup üyeleri ve roller
 
