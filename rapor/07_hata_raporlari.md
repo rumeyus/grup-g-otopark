@@ -93,7 +93,6 @@ Bütün hatalar `tests/test_otopark.py` çalıştırılarak bulunmuştur (Onur U
 
 ## 7.2 Değerlendirme
 
-<!-- TASLAK. H-01–H-05 numaraları 7.1'deki hata raporlarıyla eşleştirildi. Keşif testi sonuçları eklendi. -->
 
 `tests/test_otopark.py` içindeki 58 testin 7'si başarısız olmuştur (`kanitlar/pytest_TD-01_TD-63_cikti.txt`). Bu 7 test, birbirinden farklı 5 hataya karşılık gelir.
 

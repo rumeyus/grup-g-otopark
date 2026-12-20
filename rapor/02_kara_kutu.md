@@ -1,6 +1,6 @@
 # 2. Kara Kutu Test Tasarımı
 
-<!-- Sistem 7 durum içermediği için durum geçiş testi zorunlu değildir; yönergeye göre karar tablosu iki farklı kural grubu için yapılır. Ağırlıklı teknikler: BVA, denklik payları. -->
+Sistem 7 bir durum içermediği için durum geçiş testi uygulanmamıştır; yönergeye göre bu sistemlerde karar tablosu iki farklı kural grubu için yapılır (2.3 ve 2.4). Sistemimiz için ağırlıklı teknikler sınır değer analizi ve denklik paylarıdır.
 
 ## 2.1 Denklik payları
 
@@ -111,16 +111,16 @@ Not: `giris_dk = 1440` ve `cikis_dk = −1` değerleri tek başına geçersiz k�
 
 | Girdi | Sınır | Test değerleri | Girdi (giris_dk, cikis_dk, abone) | Test durumu |
 |---|---|---|---|---|
-| giris_dk | −1 \| 0 | −1, 0 | (−1, 600, False), (0, 600, False) |  |
-| giris_dk | 1319 \| 1320 | 1319, 1320 | (1319, 1400, False), (1320, 1400, False) |  |
-| giris_dk | 1439 \| 1440 | 1439, 1440 | (1439, 1439, False), (1440, 1439, False) |  |
-| cikis_dk | −1 \| 0 | −1, 0 | (0, −1, False), (0, 0, False) |  |
-| cikis_dk | 1439 \| 1440 | 1439, 1440 | (600, 1439, False), (600, 1440, False) |  |
-| süre | −1 \| 0 | −1, 0 | (600, 599, False), (600, 600, False) |  |
-| süre | 15 \| 16 | 15, 16 | (600, 615, False), (600, 616, False) |  |
-| süre | 60 \| 61 | 60, 61 | (600, 660, False), (600, 661, False) |  |
-| süre | 180 \| 181 | 180, 181 | (600, 780, False), (600, 781, False) |  |
-| süre | 360 \| 361 | 360, 361 | (600, 960, False), (600, 961, False) |  |
+| giris_dk | −1 \| 0 | −1, 0 | (−1, 600, False), (0, 600, False) | TD-01, TD-02 |
+| giris_dk | 1319 \| 1320 | 1319, 1320 | (1319, 1400, False), (1320, 1400, False) | TD-05, TD-06 |
+| giris_dk | 1439 \| 1440 | 1439, 1440 | (1439, 1439, False), (1440, 1439, False) | TD-09, TD-10 |
+| cikis_dk | −1 \| 0 | −1, 0 | (0, −1, False), (0, 0, False) | TD-11, TD-12 |
+| cikis_dk | 1439 \| 1440 | 1439, 1440 | (600, 1439, False), (600, 1440, False) | TD-15, TD-16 |
+| süre | −1 \| 0 | −1, 0 | (600, 599, False), (600, 600, False) | TD-17, TD-18 |
+| süre | 15 \| 16 | 15, 16 | (600, 615, False), (600, 616, False) | TD-21, TD-22 |
+| süre | 60 \| 61 | 60, 61 | (600, 660, False), (600, 661, False) | TD-25, TD-26 |
+| süre | 180 \| 181 | 180, 181 | (600, 780, False), (600, 781, False) | TD-29, TD-30 |
+| süre | 360 \| 361 | 360, 361 | (600, 960, False), (600, 961, False) | TD-33, TD-34 |
 | süre | 1439 (üst uç) | 1439 | (0, 1439, False) | TD-37 |
 
 Toplam 21 test değeri.

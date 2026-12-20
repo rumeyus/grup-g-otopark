@@ -36,7 +36,7 @@ Belirsizliklerdeki kararları ben verdim: abonelik gece tarifesinden önceliklid
 - **Hata raporları ve değerlendirme:** H-01–H-05 raporlarının taslaklarını Claude, pytest çıktısındaki sonuçlardan ve gereksinimlerden yazdı. 7.2'ye risk analizi ile hataların karşılaştırmasını ekledi.
 - **Raporun derlenmesi:** Claude raporun bütününü yönergedeki puanlama ölçütlerine göre inceledi; 2.2'deki BVA tablolarına test durumu kimliklerini, 2.4.1'deki kapsama oranlarını ve 5. bileşenin taslağını ekledi. Keşif testi şartnamesinin taslağını da Claude hazırladı.
 
-Önem derecesi, öncelik ve risk puanlarını savunabilmek için hepsini okuyup gözden geçirdim. Keşif testi oturumunu kendim yürüttüm.
+Keşif testi oturumunu kendim yürüttüm: çağrıları VS Code terminalinde kendim çalıştırdım; Claude hangi alanları deneyeceğimi önerdi, bazı denemelerin beklenen sonuçlarını gereksinimlerden belirledi ve sonuçları yorumlamama yardım etti. Oturum notlarını 4. bileşene Claude aktardı; `kanitlar/kesif_oturumu_tekrar_calistirma.txt` dosyası da oturumdaki çağrıların Claude tarafından bir betikle yeniden çalıştırılmasıyla üretildi. Önem derecesi, öncelik ve risk puanlarını savunabilmek için hepsini okuyup gözden geçirdim.
 
 ## İçindekiler
 
