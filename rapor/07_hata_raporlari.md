@@ -93,7 +93,7 @@ Bütün hatalar `tests/test_otopark.py` çalıştırılarak bulunmuştur (Onur U
 
 ## 7.2 Değerlendirme
 
-<!-- TASLAK. H-01–H-05 numaraları 7.1'deki hata raporlarıyla eşleştirildi. Keşif testi (4. bileşen) sonuçları henüz yoktur; ilgili yerler işaretlidir. -->
+<!-- TASLAK. H-01–H-05 numaraları 7.1'deki hata raporlarıyla eşleştirildi. Keşif testi sonuçları eklendi. -->
 
 `tests/test_otopark.py` içindeki 58 testin 7'si başarısız olmuştur (`kanitlar/pytest_TD-01_TD-63_cikti.txt`). Bu 7 test, birbirinden farklı 5 hataya karşılık gelir.
 
@@ -106,7 +106,7 @@ Bütün hatalar `tests/test_otopark.py` çalıştırılarak bulunmuştur (Onur U
 | H-03 | Tam 15 dakikalık kalışa ücret alınıyor | TD-21 | 2 değerli BVA, 3 değerli BVA, Karar Tablosu 1 (KT1-C) |
 | H-04 | Tam 180 dakikalık kalışa 80 TL yerine 120 TL alınıyor | TD-29 | 2 değerli BVA, 3 değerli BVA |
 | H-05 | Gece giren aboneden gece tarifesi alınıyor | TD-52 | Karar Tablosu 1 (KT1-A, kural 1); beklenen sonuç B-02 varsayımından |
-| <!-- Keşif testinde bulunan hatalar varsa buraya --> | | | Keşif testi / hata tahmini |
+| (H-01, H-03, H-05) | Keşif testinde yeni hata bulunmadı; mevcut üç hata yeni kombinasyonlarda tekrarlandı (bkz. 4.2) | — | Keşif testi |
 
 Sonuçlara göre en verimli teknik **sınır değer analizi** olmuştur: 5 hatanın 4'ü (H-01–H-04) BVA test değerleriyle bulunmuştur. Bu hataların ortak noktası, sınırın bir birim kaymış olmasıdır (`>=` yerine `>`, `<=` yerine `<`, 180 yerine 179, eşitliğin geçersiz sayılması). Bu tür hatalar yalnızca sınır değerin kendisi denendiğinde ortaya çıkar.
 
@@ -116,7 +116,7 @@ Sonuçlara göre en verimli teknik **sınır değer analizi** olmuştur: 5 hatan
 
 **Belirsizlik analizi** (1.2) tek başına bir test tekniği değildir, ama H-02 ve H-05'in hata sayılabilmesi ona bağlıdır. Gereksinim metni bu iki durumda beklenen sonucu açıkça vermez. B-02 ve B-03 varsayımları yazılmasaydı, bu testlerin beklenen sonucu tartışmalı kalırdı.
 
-<!-- Keşif testi: oturumda bulunan hatalar ve bunların yukarıdaki tekniklerle bulunup bulunmadığı buraya eklenecek. -->
+**Keşif testi** yeni bir hata bulmadı, ama mevcut hataların etkisini genişletti. Takımın testleri her sınırı tek başına denemişti; keşif oturumunda iki sınır aynı anda denendi. Tam 22:00'de giren ve tam 15 dakika kalan müşteriden 50 TL alındı: H-01 ve H-03 birlikte, sınırlardan hiçbirinin tek başına göstermediği bir sonuç üretti. 22:01'de girip tam 15 dakika kalan müşteriden ise 60 TL alındı; yani H-03 gece de geçerlidir. Gece giren abone ile yapılan ek deneme (23:20 giriş) H-05'in tek bir değerle sınırlı olmadığını, gece giren bütün aboneleri etkilediğini doğruladı.
 
 ### Hangi teknik bir şey bulmadı?
 
@@ -125,7 +125,7 @@ Sonuçlara göre en verimli teknik **sınır değer analizi** olmuştur: 5 hatan
 - **Geçersiz girdi payları:** Ondalık sayı, metin, `None`, `True`/`False` ve 1/0 abone girdileri (TD-38–TD-51) beklendiği gibi ValueError verdi. Geçersiz girdilerin reddinde hata bulunmadı. Girdi doğrulamasındaki tek hata (H-02) bunun tersidir: geçerli bir girdi (giriş = çıkış) reddediliyor ve bu hatayı geçersiz paylar değil, geçerli payın sınırını deneyen BVA buldu.
 - **Beyaz kutu kapsama analizi:** Kara kutu testleri ilk ölçümde %100 ifade ve %100 dal kapsamasına ulaştı; kapsama ölçümü yeni bir test gerektirmedi. Beyaz kutu incelemesiyle eklenen TD-60–TD-63 de geçti. Kapsama ölçümü yeni hata bulmadı, ama iki önemli gözlem sağladı. Birincisi: TD-62'de (abone, giriş 1320) iki hata birbirini gizliyor; H-01 yüzünden müşteri gece kontrolünden geçmiyor ve abone kontrolüne düşerek doğru sonucu (0 TL) alıyor. İkincisi: %100 dal kapsamasına rağmen 5 hata vardı. Kapsama, hatanın yokluğunu göstermez (bkz. 3.4).
 
-<!-- Keşif testi hata bulmadıysa buraya eklenecek. -->
+- **Keşif testinin kademe ve hata tahmini bölümleri:** Kademeleri farklı başlangıç saatleriyle (0, 1000, 1079, 1300) denemek ve hata tahmini girdileri (çok büyük sayı, metin "True", `nan`, `1e3`) hata bulmadı. Kademe hesabı başlangıç saatinden bağımsız doğru çalışıyor ve girdi kontrolü bu uç değerleri de reddediyor.
 
 ### Bir dahaki sefere neyi farklı yapardık?
 
@@ -138,4 +138,4 @@ Sonuçlara göre en verimli teknik **sınır değer analizi** olmuştur: 5 hatan
 
 Bulunan beş hatanın her biri 6.1'deki bir riske karşılık gelmektedir: H-01 R-02'ye, H-02 R-05'e, H-03 R-01'e, H-04 R-04'e, H-05 ise R-06'ya (ve R-03'e) bağlıdır. Yüksek öncelikli iki riskin (R-02, R-04) ikisinde de hata çıkmıştır. Hataların dördü sınır değerlerde, biri kural sırasındadır; bu, risk analizinde olasılığı yüksek puanlanan "sınırda bir fazla/bir eksik" ve "kural sırası" türü hatalarla uyumludur. Öte yandan R-03'te (abonelik kontrolü) olasılık düşük (2) puanlanmıştı ve abonelik kontrolünün kendisi doğru çalışıyor; aboneyi etkileyen H-05'in asıl nedeni kontrolün yeri, yani kural sırasıdır (R-06).
 
-<!-- Keşif testi tamamlanınca: keşifte bulunan hatalar varsa hangi riske karşılık geldikleri buraya eklenecek. -->
+Keşif testinin bulguları da aynı riskleri doğruladı: hatalar R-01, R-02 ve R-06'nın kesiştiği yerde (gece sınırı, ücretsiz süre ve abonelik birlikte) yoğunlaştı. Kademelerin farklı başlangıç saatleriyle denendiği R-04 alanında ve geçersiz girdilerin denendiği R-05 alanında keşif testi yeni bir sorun bulmadı.

@@ -1,0 +1,22 @@
+Keşif testi oturumu (20.12.2026, 20:06–20:41, Murat Can Akyol) – denenen çağrıların yeniden çalıştırılması
+Not: Oturum VS Code terminalinde etkileşimli Python ile yürütüldü. Bu dosya, oturumda denenen çağrıların
+aynı sırayla bir betikle yeniden çalıştırılmasıyla üretilmiştir; sistem kodu değiştirilmemiştir.
+Çalıştırma: 20.12.2026 20:43 (İstanbul saati), Python 3.10.12, Linux
+
+Çağrı                            Beklenen     Gerçekleşen
+f(600, 700, False)               80           80
+f(1320, 1335, False)             0            50   <-- FARKLI
+f(1321, 1336, False)             0            60   <-- FARKLI
+f(1350, 1360, True)              0            0
+f(1320, 1335, True)              0            0
+f(1400, 1439, True)              0            60   <-- FARKLI
+f(600, 780, True)                0            0
+f(0, 60, False)                  50           50
+f(1000, 1360, False)             120          120
+f(1079, 1439, False)             120          120
+f(1300, 1439, False)             80           80
+f(600, 10**9, False)             ValueError   ValueError: Çıkış 0-1439 aralığında tam sayı olmalıdır
+f(600, 700, "True")              ValueError   ValueError: Abone bilgisi True/False olmalıdır
+f(600, 700)                      TypeError    TypeError: otopark_ucreti() missing 1 required positional argument: 'abone'
+f(float("nan"), 700, False)      ValueError   ValueError: Giriş 0-1439 aralığında tam sayı olmalıdır
+f(1e3, 1100, False)              ValueError   ValueError: Giriş 0-1439 aralığında tam sayı olmalıdır
