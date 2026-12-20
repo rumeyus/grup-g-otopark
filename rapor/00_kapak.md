@@ -29,6 +29,15 @@
 
 Belirsizliklerdeki kararları ben verdim: abonelik gece tarifesinden önceliklidir (B-02), giriş ve çıkışın eşit olması geçerlidir (B-03), ondalık sayılar, 1/0 abone değerleri ve `True`/`False` dakika değerleri geçersizdir (B-04–B-06). Claude, test durumlarındaki beklenen sonuçları `sistemler/otopark.py` kodundan değil, yalnızca gereksinimlerden ve bu varsayımlardan hesaplayan bir betikle kontrol etti. Taslakların hepsini okuyup gözden geçirdim, gereken yerlerde değiştirdim.
 
+**Murat Can Akyol (test yöneticisi):** Çalışmamda Anthropic'in Claude modelini (Claude uygulaması) kullandım. Claude'u şu işler için kullandım:
+
+- **Görevimi anlamak:** Yönergeden test yöneticisinin sorumluluklarını çıkarmak ve işlerin sırasını planlamak.
+- **Risk analizi:** Elle yazdığım ilk risk listesini Claude'a gösterdim; Claude bunların risk değil test sorusu biçiminde olduğunu, bazılarının tekrar ettiğini ve geçersiz girdi ile kural çakışması risklerinin eksik olduğunu söyledi. Riskleri bu geri bildirimle yeniden yazdım; son metni, olasılık ve etki puanlarının ilk önerisini ve 6.2 açıklamasının taslağını Claude hazırladı.
+- **Hata raporları ve değerlendirme:** H-01–H-05 raporlarının taslaklarını Claude, pytest çıktısındaki sonuçlardan ve gereksinimlerden yazdı. 7.2'ye risk analizi ile hataların karşılaştırmasını ekledi.
+- **Raporun derlenmesi:** Claude raporun bütününü yönergedeki puanlama ölçütlerine göre inceledi; 2.2'deki BVA tablolarına test durumu kimliklerini, 2.4.1'deki kapsama oranlarını ve 5. bileşenin taslağını ekledi. Keşif testi şartnamesinin taslağını da Claude hazırladı.
+
+Önem derecesi, öncelik ve risk puanlarını savunabilmek için hepsini okuyup gözden geçirdim. Keşif testi oturumunu kendim yürüttüm.
+
 ## İçindekiler
 
 1. Test esası ve test koşulları

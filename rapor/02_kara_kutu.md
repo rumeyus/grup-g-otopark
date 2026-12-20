@@ -111,17 +111,17 @@ Not: `giris_dk = 1440` ve `cikis_dk = −1` değerleri tek başına geçersiz k�
 
 | Girdi | Sınır | Test değerleri | Girdi (giris_dk, cikis_dk, abone) | Test durumu |
 |---|---|---|---|---|
-| giris_dk | −1 \| 0 | −1, 0 | (−1, 600, False), (0, 600, False) | |
-| giris_dk | 1319 \| 1320 | 1319, 1320 | (1319, 1400, False), (1320, 1400, False) | |
-| giris_dk | 1439 \| 1440 | 1439, 1440 | (1439, 1439, False), (1440, 1439, False) | |
-| cikis_dk | −1 \| 0 | −1, 0 | (0, −1, False), (0, 0, False) | |
-| cikis_dk | 1439 \| 1440 | 1439, 1440 | (600, 1439, False), (600, 1440, False) | |
-| süre | −1 \| 0 | −1, 0 | (600, 599, False), (600, 600, False) | |
-| süre | 15 \| 16 | 15, 16 | (600, 615, False), (600, 616, False) | |
-| süre | 60 \| 61 | 60, 61 | (600, 660, False), (600, 661, False) | |
-| süre | 180 \| 181 | 180, 181 | (600, 780, False), (600, 781, False) | |
-| süre | 360 \| 361 | 360, 361 | (600, 960, False), (600, 961, False) | |
-| süre | 1439 (üst uç) | 1439 | (0, 1439, False) | |
+| giris_dk | −1 \| 0 | −1, 0 | (−1, 600, False), (0, 600, False) |  |
+| giris_dk | 1319 \| 1320 | 1319, 1320 | (1319, 1400, False), (1320, 1400, False) |  |
+| giris_dk | 1439 \| 1440 | 1439, 1440 | (1439, 1439, False), (1440, 1439, False) |  |
+| cikis_dk | −1 \| 0 | −1, 0 | (0, −1, False), (0, 0, False) |  |
+| cikis_dk | 1439 \| 1440 | 1439, 1440 | (600, 1439, False), (600, 1440, False) |  |
+| süre | −1 \| 0 | −1, 0 | (600, 599, False), (600, 600, False) |  |
+| süre | 15 \| 16 | 15, 16 | (600, 615, False), (600, 616, False) |  |
+| süre | 60 \| 61 | 60, 61 | (600, 660, False), (600, 661, False) |  |
+| süre | 180 \| 181 | 180, 181 | (600, 780, False), (600, 781, False) |  |
+| süre | 360 \| 361 | 360, 361 | (600, 960, False), (600, 961, False) |  |
+| süre | 1439 (üst uç) | 1439 | (0, 1439, False) | TD-37 |
 
 Toplam 21 test değeri.
 
@@ -131,22 +131,22 @@ Toplam 21 test değeri.
 
 | Girdi | Sınır değeri | Test değerleri | Girdi (giris_dk, cikis_dk, abone) | Test durumu |
 |---|---|---|---|---|
-| giris_dk | 0 | −1, 0, 1 | (−1, 600, False), (0, 600, False), (1, 600, False) | |
-| giris_dk | 1319 | 1318, 1319, 1320 | (1318, 1400, False), (1319, 1400, False), (1320, 1400, False) | |
-| giris_dk | 1320 | 1319, 1320, 1321 | (1319, 1400, False), (1320, 1400, False), (1321, 1400, False) | |
-| giris_dk | 1439 | 1438, 1439, 1440 | (1438, 1439, False), (1439, 1439, False), (1440, 1439, False) | |
-| cikis_dk | 0 | −1, 0, 1 | (0, −1, False), (0, 0, False), (0, 1, False) | |
-| cikis_dk | 1439 | 1438, 1439, 1440 | (600, 1438, False), (600, 1439, False), (600, 1440, False) | |
-| süre | 0 | −1, 0, 1 | (600, 599, False), (600, 600, False), (600, 601, False) | |
-| süre | 15 | 14, 15, 16 | (600, 614, False), (600, 615, False), (600, 616, False) | |
-| süre | 16 | 15, 16, 17 | (600, 615, False), (600, 616, False), (600, 617, False) | |
-| süre | 60 | 59, 60, 61 | (600, 659, False), (600, 660, False), (600, 661, False) | |
-| süre | 61 | 60, 61, 62 | (600, 660, False), (600, 661, False), (600, 662, False) | |
-| süre | 180 | 179, 180, 181 | (600, 779, False), (600, 780, False), (600, 781, False) | |
-| süre | 181 | 180, 181, 182 | (600, 780, False), (600, 781, False), (600, 782, False) | |
-| süre | 360 | 359, 360, 361 | (600, 959, False), (600, 960, False), (600, 961, False) | |
-| süre | 361 | 360, 361, 362 | (600, 960, False), (600, 961, False), (600, 962, False) | |
-| süre | 1439 (üst uç) | 1438, 1439 (1440 geçerli girdilerle oluşturulamaz) | (0, 1438, False), (0, 1439, False) | |
+| giris_dk | 0 | −1, 0, 1 | (−1, 600, False), (0, 600, False), (1, 600, False) | TD-01, TD-02, TD-03 |
+| giris_dk | 1319 | 1318, 1319, 1320 | (1318, 1400, False), (1319, 1400, False), (1320, 1400, False) | TD-04, TD-05, TD-06 |
+| giris_dk | 1320 | 1319, 1320, 1321 | (1319, 1400, False), (1320, 1400, False), (1321, 1400, False) | TD-05, TD-06, TD-07 |
+| giris_dk | 1439 | 1438, 1439, 1440 | (1438, 1439, False), (1439, 1439, False), (1440, 1439, False) | TD-08, TD-09, TD-10 |
+| cikis_dk | 0 | −1, 0, 1 | (0, −1, False), (0, 0, False), (0, 1, False) | TD-11, TD-12, TD-13 |
+| cikis_dk | 1439 | 1438, 1439, 1440 | (600, 1438, False), (600, 1439, False), (600, 1440, False) | TD-14, TD-15, TD-16 |
+| süre | 0 | −1, 0, 1 | (600, 599, False), (600, 600, False), (600, 601, False) | TD-17, TD-18, TD-19 |
+| süre | 15 | 14, 15, 16 | (600, 614, False), (600, 615, False), (600, 616, False) | TD-20, TD-21, TD-22 |
+| süre | 16 | 15, 16, 17 | (600, 615, False), (600, 616, False), (600, 617, False) | TD-21, TD-22, TD-23 |
+| süre | 60 | 59, 60, 61 | (600, 659, False), (600, 660, False), (600, 661, False) | TD-24, TD-25, TD-26 |
+| süre | 61 | 60, 61, 62 | (600, 660, False), (600, 661, False), (600, 662, False) | TD-25, TD-26, TD-27 |
+| süre | 180 | 179, 180, 181 | (600, 779, False), (600, 780, False), (600, 781, False) | TD-28, TD-29, TD-30 |
+| süre | 181 | 180, 181, 182 | (600, 780, False), (600, 781, False), (600, 782, False) | TD-29, TD-30, TD-31 |
+| süre | 360 | 359, 360, 361 | (600, 959, False), (600, 960, False), (600, 961, False) | TD-32, TD-33, TD-34 |
+| süre | 361 | 360, 361, 362 | (600, 960, False), (600, 961, False), (600, 962, False) | TD-33, TD-34, TD-35 |
+| süre | 1439 (üst uç) | 1438, 1439 (1440 geçerli girdilerle oluşturulamaz) | (0, 1438, False), (0, 1439, False) | TD-36, TD-37 |
 
 Tekrar edenler çıkarıldığında toplam 37 farklı test değeri vardır. 2 değerli BVA'ya göre eklenen 16 değer: giriş için 1, 1318, 1321, 1438; çıkış için 1, 1438; süre için 1, 14, 17, 59, 62, 179, 182, 359, 362, 1438.
 
@@ -269,6 +269,21 @@ Kural grubu: G5'teki süre kademeleri, yani karar tablosu 1'deki E3 eyleminin ay
 - **Karar tablosu 1'den farkı:** Bu tabloda aynı eyleme sahip iki geçerli kural yoktur; her kademe farklı bir ücrete karşılık gelir. Sadeleştirme, sütun birleştirmekten değil imkânsız kombinasyonların ayıklanmasından gelir.
 
 Sadeleştirilmiş tablo 4 kural içerir; her kural en az bir test durumuyla kapsanır. Kademelerin sınırları ayrıca sınır değer analizinde (2.2) test edilmiştir.
+
+## 2.4.1 Sınır değer ve karar tablosu kapsama oranları
+
+| Teknik | Kapsama öğesi | Toplam | Test edilen | Kapsama oranı |
+|---|---|---|---|---|
+| 2 değerli BVA | Sınır değeri | 21 | 21 | %100 |
+| 3 değerli BVA | Sınır değeri ve komşuları (tekrar edenler çıkarılmış) | 37 | 37 | %100 |
+| Karar tablosu 1 | Sadeleştirilmiş tablodaki kural | 4 | 4 | %100 |
+| Karar tablosu 2 | Sadeleştirilmiş tablodaki kural (imkânsız kurallar hariç) | 4 | 4 | %100 |
+
+Hesaplama: kapsama oranı = test edilen öğe sayısı / toplam öğe sayısı × 100. BVA tablolarındaki her test değerinin hangi test durumuyla denendiği 2.2'deki "Test durumu" sütunlarında gösterilmiştir.
+
+Karar tablosu 1'de kurallar şu test durumlarıyla kapsanmıştır: Kural A: TD-52, TD-53 (ve beyaz kutu ek testleri TD-62, TD-63); Kural B: TD-06, TD-07; Kural C: TD-08, TD-21, TD-54; Kural D: TD-05, TD-22. Tam tablo (8 kural) üzerinden bakıldığında Kural 2 (abone, giriş 22:00 veya sonrası, süre 15 dakika veya daha kısa) ayrı bir test durumuyla denenmemiştir; bu kural, eylemi aynı olduğu için sadeleştirmede Kural A'ya katılmıştır. Tam tablo üzerinden kapsama 7 / 8 = %87,5'tir.
+
+Karar tablosu 2'de kurallar şu test durumlarıyla kapsanmıştır: Kural A: TD-25; Kural B: TD-26; Kural C: TD-30; Kural D: TD-34. İmkânsız kurallar (2, 3, 4, 6) test edilemeyeceği için hesaba katılmamıştır.
 
 ## 2.5 Test durumları
 
