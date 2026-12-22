@@ -37,6 +37,14 @@ Belirsizliklerdeki kararları ben verdim: abonelik gece tarifesinden önceliklid
 
 Keşif testi oturumunu kendim yürüttüm: çağrıları VS Code terminalinde kendim çalıştırdım; Claude hangi alanları deneyeceğimi önerdi, bazı denemelerin beklenen sonuçlarını gereksinimlerden belirledi ve sonuçları yorumlamama yardım etti. Oturum notlarını 4. bileşene Claude aktardı; `kanitlar/kesif_oturumu_tekrar_calistirma.txt` dosyası da oturumdaki çağrıların Claude tarafından bir betikle yeniden çalıştırılmasıyla üretildi. Önem derecesi, öncelik ve risk puanlarını savunabilmek için hepsini okuyup gözden geçirdim.
 
+**Onur Uzun (beyaz kutu ve otomasyon sorumlusu):** Çalışmamda Google Antigravity ortamında Gemini modelini kullandım. Aracı şu işler için kullandım:
+
+- **Test otomasyonu:** 2. bileşendeki 54 kara kutu test durumunu (`TD-01`–`TD-54`) `@pytest.mark.parametrize` yapısıyla `tests/test_otopark.py` dosyasına aktarmak, izlenebilirlik etiketlerini (`TD-xx / Gx`) düzenlemek ve geçersiz girdiler için `pytest.raises(ValueError)` yapısını kurmak.
+- **Beyaz kutu analizi ve ek testler:** `sistemler/otopark.py` kodunu satır satır inceleyerek `coverage.py` raporunda ayrı dal olarak görünmeyen bileşik `or` alt-koşullarını (`TD-60`, `TD-61`) ve koşul sırası etkileşimlerini (`TD-62`, `TD-63`) belirlemek.
+- **Raporlama ve doğrulama:** `rapor/03_beyaz_kutu.md` (3.1–3.4) taslağını oluşturmak, %100 dal kapsamasına rağmen bulunmayan hatalar üzerine teknik yorumu yapılandırmak ve teslim öncesi rapor/kanıt tutarlılığını kontrol etmek.
+
+Tüm beklenen sonuçların `sistemler/otopark.py` kodundan değil gereksinimlerden (`G1`–`G5`) ve belirsizlik varsayımlarından (`B-01`–`B-06`) alınmasını sağladım. Testleri ve kapsama ölçümlerini (`pytest`, `coverage run`, `coverage report`, `coverage html`) kendi bilgisayarımda çalıştırıp çıktıları `kanitlar/` ve `kapsama/` klasörlerine kaydettim; başarısız olan 7 testin nedenlerini ve %100 dal kapsaması yorumunu savunabilmek için tek tek inceleyip doğruladım.
+
 ## İçindekiler
 
 1. Test esası ve test koşulları
