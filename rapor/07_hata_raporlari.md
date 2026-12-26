@@ -104,14 +104,14 @@ Bütün hatalar `tests/test_otopark.py` çalıştırılarak bulunmuştur (Onur U
 | H-02 | Giriş ve çıkış eşitken 0 TL yerine ValueError veriliyor | TD-09, TD-12, TD-18 | 2 değerli BVA, 3 değerli BVA, denklik payı DP-19; beklenen sonuç B-03 varsayımından |
 | H-03 | Tam 15 dakikalık kalışa ücret alınıyor | TD-21 | 2 değerli BVA, 3 değerli BVA, Karar Tablosu 1 (KT1-C) |
 | H-04 | Tam 180 dakikalık kalışa 80 TL yerine 120 TL alınıyor | TD-29 | 2 değerli BVA, 3 değerli BVA |
-| H-05 | Gece giren aboneden gece tarifesi alınıyor | TD-52 | Karar Tablosu 1 (KT1-A, kural 1); beklenen sonuç B-02 varsayımından |
+| H-05 | Gece giren aboneden gece tarifesi alınıyor | TD-52 | Karar Tablosu 1 (KT1-A, kural 1), denklik payı DP-14; beklenen sonuç B-02 varsayımından |
 | (H-01, H-03, H-05) | Keşif testinde yeni hata bulunmadı; mevcut üç hata yeni kombinasyonlarda tekrarlandı (bkz. 4.2) | — | Keşif testi |
 
 Sonuçlara göre en verimli teknik **sınır değer analizi** olmuştur: 5 hatanın 4'ü (H-01–H-04) BVA test değerleriyle bulunmuştur. Bu hataların ortak noktası, sınırın bir birim kaymış olmasıdır (`>=` yerine `>`, `<=` yerine `<`, 180 yerine 179, eşitliğin geçersiz sayılması). Bu tür hatalar yalnızca sınır değerin kendisi denendiğinde ortaya çıkar.
 
 **Karar tablosu** ise BVA'nın bulamayacağı bir hatayı bulmuştur. H-05 tek bir girdinin sınırıyla ilgili değildir; iki koşulun (abone ve gece girişi) birlikte doğru olduğu kombinasyonda ortaya çıkar. BVA testleri abone = False sabit tutularak tasarlandığı için bu kombinasyonu hiç denemez. Bu kombinasyonu Karar Tablosu 1'in 1. kuralı zorunlu kılmıştır.
 
-**Denklik payları** tabloda H-01 ve H-02 için de yer alır. Ancak bunun nedeni, DP-03 ve DP-19 paylarını temsil eden test durumlarının sınır değerlerden (1320 ve süre 0) seçilmiş olmasıdır. Payın ortasından bir temsilci seçilseydi (örneğin giriş 1350 ya da süre 10), iki hata da bulunamazdı. Bu nedenle bu iki bulgunun asıl kaynağı BVA'dır.
+**Denklik payları** tabloda H-01, H-02 ve H-05 için de yer alır. H-01 ve H-02'de bunun nedeni, DP-03 ve DP-19 paylarını temsil eden test durumlarının sınır değerlerden (1320 ve süre 0) seçilmiş olmasıdır. Payın ortasından bir temsilci seçilseydi (örneğin giriş 1350 ya da süre 10), iki hata da bulunamazdı. Bu nedenle bu iki bulgunun asıl kaynağı BVA'dır. H-05'te ise DP-14'ü (abone) temsil eden TD-52'nin gece girişi karar tablosunun 1. kuralından gelir; pay yalnızca gündüz abonesiyle (TD-53) denenseydi hata bulunamazdı.
 
 **Belirsizlik analizi** (1.2) tek başına bir test tekniği değildir, ama H-02 ve H-05'in hata sayılabilmesi ona bağlıdır. Gereksinim metni bu iki durumda beklenen sonucu açıkça vermez. B-02 ve B-03 varsayımları yazılmasaydı, bu testlerin beklenen sonucu tartışmalı kalırdı.
 
