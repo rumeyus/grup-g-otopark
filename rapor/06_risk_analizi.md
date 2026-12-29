@@ -16,7 +16,7 @@ Olasılık ve etki 1–5 arası puanlanmıştır (olasılık: 1 = çok düşük,
 ### Puan gerekçeleri
 
 - **R-01:** Olasılık 4, çünkü tam 15. dakikada `<=` yerine `<` yazmak çok yaygın bir hatadır. Etki 3, çünkü zarar kısa park eden müşterilerle sınırlıdır (50 TL), ama memnuniyetsizlik yaratır.
-- **R-02:** Olasılık 4, çünkü 1320 sınırı gündüz ve gece kurallarının ayrıldığı yerdir ve sınır hatasına açıktır. Etki 4, çünkü hata iki yönde de zarar verir (kısa kalandan fazla, uzun kalandan eksik ücret) ve her gece girişini etkiler.
+- **R-02:** Olasılık 4, çünkü 1320 sınırı gündüz ve gece kurallarının ayrıldığı yerdir ve sınır hatasına açıktır. Etki 4, çünkü hata iki yönde de zarar verir (gece girişi gündüz sayılırsa 60 dakikaya kadar kalandan eksik, daha uzun kalandan fazla ücret alınır; gündüz girişi gece sayılırsa tersi olur) ve her gece girişini etkiler.
 - **R-03:** Olasılık 2, çünkü tek bir boolean kontrolüdür. Etki 4, çünkü hata olursa ya bütün abonelerden ücret alınır ya da abone olmayanlar ücretsiz çıkar.
 - **R-04:** Olasılık 4, çünkü üç ayrı sınır vardır ve her birinde "dahil" kuralı uygulanır. Etki 4, çünkü en sık kullanılan ücret hesabıdır.
 - **R-05:** Olasılık 3, çünkü girdi kontrolleri sık unutulur ve geçerli bir girdinin (B-03) yanlışlıkla reddedilmesi de olasıdır. Etki 3, çünkü normal kullanımda nadir görülür.

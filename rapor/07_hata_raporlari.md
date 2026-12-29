@@ -86,7 +86,7 @@ Bütün hatalar `tests/test_otopark.py` çalıştırılarak bulunmuştur (Onur U
 | Tekrar üretme adımları | `otopark_ucreti(1350, 1410, True)` çağrılır (giriş 22:30, süre 60 dakika, abone). |
 | Beklenen sonuç | 0 TL. G2'ye göre abonelerden ücret alınmaz; B-02 varsayımına göre abonelik gece tarifesinden önceliklidir. |
 | Gerçekleşen sonuç | 60 TL döndü. Gündüz giren abone (TD-53) doğru sonucu (0 TL) alıyor. Tam 22:00'de giren abone (TD-62) H-01 yüzünden gece kontrolüne takılmadığı için doğru sonucu alıyor; iki hata birbirini gizliyor. Koddaki olası yer: satır 26–29, gece kontrolü abone kontrolünden önce yapılıyor. |
-| Önem derecesi (severity) | Yüksek. Tek bir dakikayla sınırlı değil: 22:00'den sonra girip 15 dakikadan uzun kalan bütün abonelerden haksız ücret alınıyor. |
+| Önem derecesi (severity) | Yüksek. Tek bir dakikayla sınırlı değil: 22:00'den sonra girip 15 dakika veya daha uzun kalan bütün abonelerden haksız ücret alınıyor (tam 15 dakikada H-03 ile birlikte: `otopark_ucreti(1350, 1365, True)` 60 TL döndürüyor). |
 | Öncelik (priority) | Yüksek. Bütün bir müşteri grubunu sistematik olarak etkiliyor; ancak beklenen sonuç B-02 varsayımına dayandığı için önce bu varsayım doğrulanmalı. |
 | Hatayı bulan teknik | Karar Tablosu 1 (KT1-A, kural 1), denklik payı DP-14 |
 | Kanıt | `kanitlar/pytest_TD-01_TD-63_cikti.txt`: `assert 60 == 0`, `where 60 = otopark_ucreti(1350, 1410, True)` |
