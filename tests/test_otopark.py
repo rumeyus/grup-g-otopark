@@ -7,8 +7,8 @@ Yazım kuralları:
 - Kimlikler rapor/02_kara_kutu.md içindeki test durumu tablosuyla birebir
   eşleşmelidir.
 - Beklenen sonuç her zaman gereksinimden alınır, koddan değil.
-- Geçersiz girdilerde ValueError beklendiğini pytest.raises ile test edin.
-- Yazım biçimi için tests/test_ornek.py dosyasına bakın.
+- Geçersiz girdilerde ValueError beklendiğini pytest.raises ile
+  test edin.
 """
 import pytest
 
