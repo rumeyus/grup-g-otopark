@@ -2,6 +2,8 @@
 
 YZG3001 Yazılım Testi dönem ödevi (Mini Test Projesi) için grubumuzun çalışma reposu. Çalışma kuralları için [CALISMA_KURALLARI.md](CALISMA_KURALLARI.md) dosyasına bakın.
 
+**Teslim dosyası:** [Grup_G_Otopark.zip](Grup_G_Otopark.zip) (rapor, testler, kapsama raporu ve kanıtlar). Raporu doğrudan okumak için: [rapor.pdf](rapor.pdf).
+
 ## Klasörler
 
 ```
@@ -14,6 +16,7 @@ rapor/gorseller/       Rapordaki görseller
 kapsama/               Kapsama raporunun HTML çıktısı            -> teslim
 kanitlar/              Yürütme ve hata kanıtları                 -> teslim
 rapor.pdf              rapor/ dosyalarından üretilen rapor       -> teslim
+Grup_G_Otopark.zip     Teslim edilen zip dosyası
 ```
 
 ## Kurulum
